@@ -1,0 +1,1 @@
+{"mappings":"ACAA","sources":["test-deploy-v3.cec2b2ce.css","src/css/index.css"],"sourcesContent":["body {\n  color: #fff;\n  background-color: #5b4d4d;\n}\n/*# sourceMappingURL=test-deploy-v3.cec2b2ce.css.map */\n","body {\n  background-color: #5b4d4d;\n  color: #ffffff;\n}\n"],"names":[],"version":3,"file":"test-deploy-v3.cec2b2ce.css.map"}
