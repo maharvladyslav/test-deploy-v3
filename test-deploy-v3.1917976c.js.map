@@ -1,0 +1,1 @@
+{"mappings":"ACAA,QAAQ,GAAG,CAAC","sources":["<anon>","src/index.js"],"sourcesContent":["var $35da740d59af89ba$exports = {};\nconsole.log(\"Js work\");\n\n\n//# sourceMappingURL=test-deploy-v3.1917976c.js.map\n","console.log(\"Js work\");\n"],"names":["console","log"],"version":3,"file":"test-deploy-v3.1917976c.js.map"}
